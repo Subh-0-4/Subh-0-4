@@ -34,15 +34,6 @@ Apps deployed on **AWS (EC2, S3, Lambda)**.
 
 ---
 
-## 📊 GitHub Stats  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Subh-0-4&show_icons=true&theme=tokyonight" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Subh-0-4&layout=compact&theme=tokyonight" height="160" />
-</p>
-
----
-
 ## 🌍 Connect with Me  
 
 <p align="center">
